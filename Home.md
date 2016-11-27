@@ -1,1 +1,2 @@
-![Screenshot 1](pics/screen1.png)Welcome to the Jerdy-Inspector wiki!
+![Spectrum Analyzer](https://github.com/mmottaghi/Jerdy-Inspector/wiki/pics/screen1.png)
+
